@@ -3,6 +3,7 @@
 #include <string>
 #include <locale>
 
+
 using namespace std;
 
 void resetStream(istream &in)
